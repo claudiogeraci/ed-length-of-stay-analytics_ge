@@ -32,3 +32,13 @@ An interactive Microsoft Power BI dashboard analysing Accident & Emergency (A&E)
 
 - Open the `.pbix` report in Power BI Desktop to explore interactive cross-filtering across years, arrival modes, and specialties.
 - Any dataset used for demonstration or portfolio sharing is anonymised or representative sample data.
+
+
+
+<img width="915" height="809" alt="image" src="https://github.com/user-attachments/assets/b681b0c2-aac1-426e-b974-ab456c642e63" />
+
+
+
+<img width="810" height="808" alt="image" src="https://github.com/user-attachments/assets/19e20645-a6a2-4fa8-86cb-2ee188e5b13e" />
+
+

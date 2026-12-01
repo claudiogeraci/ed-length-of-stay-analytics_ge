@@ -46,3 +46,5 @@ RETURN
 **Ambulance arrivals experience substantially higher 4-hour breach rates than walk-ins, patients arriving with ambulance are more likely to need an inpatient bed, exposing them to downstream flow bottlenecks (ward bed availability, specialty review delays, and discharge/admission decision queues).
 
 <img width="1979" height="1174" alt="image" src="https://github.com/user-attachments/assets/847e1862-2434-44fd-88c6-4db886d99a10" />
+
+**a clean star schema, modular DAX measures, tidy small multiples, and clear report documentation

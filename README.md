@@ -1,50 +1,45 @@
-# ed-length-of-stay-analytics_ge
-Power BI analytics
-# NHS A&E 4-Hour Breach Rate Analysis (2020–2025)
+#A&E Performance & 4-Hour Breach Analysis (2020–2025)
 
-## Overview
-An interactive Power BI report analysing Accident & Emergency (A&E) patient attendances and 4-hour operational target breaches across hospital specialties from 2020 to 2025. The dashboard pairs visual trend comparison with exact cross-tabulated figures to highlight where patient flow bottlenecks occur.
+An interactive Microsoft Power BI dashboard analysing Accident & Emergency (A&E) attendances and 4-hour breach performance between 2020 and 2025, segmented by arrival mode, clinical specialty, and time.
 
-## Methodology & Data Preparation
-* **Data Structuring:** Cleaned and shaped historical attendance records (`Raw_Data`) across departure years (`2020–2025`), clinical specialties, attendance counts, and 4-hour breach indicators (`Y`/`N`).
-* **Visual Strategy:** 
-  * **Clustered Column Chart:** Compares independent specialty breach percentages on a shared `0%–90%` baseline with direct data labels, avoiding the distortion of stacked percentage bars.
-  * **Year-by-Specialty Matrix:** Provides exact percentage lookups across years and departments for operational review.
+Table of Contents
 
-## DAX Calculation
-To ensure accurate percentage calculations across any active slicer, row, or column filter context, the `Breach Rate` measure was written using explicit filter modification and safe division:
+Dashboard Structure
 
-```dax
-Breach Rate = 
-VAR Breaches = 
-    CALCULATE(
-        COUNT('Raw_Data'[Attendances]),
-        'Raw_Data'[4HourBreach] = "Y"
-    )
-VAR TotalAttendances = 
-    CALCULATE(
-        COUNT('Raw_Data'[Attendances]),
-        REMOVEFILTERS('Raw_Data'[4HourBreach])
-    )
-RETURN
-    DIVIDE(Breaches, TotalAttendances, 0)
-```
+Key Operational Insights
 
-## Key Operational Insights
-* **Downstream Inpatient Bottlenecks:** Specialties reliant on inpatient bed availability show the highest breach rates—led by **Medicine** (peaking at **89%** in 2022–2023 and moderating to **76%** in 2025) and **Trauma & Orthopaedics** (**88%** in 2022 to **72%** in 2025).
-* **Front-Door Pathways:** Direct emergency and paediatric streams maintain consistently lower breach rates across the same period (**Emergency Department:** `3%–18%`; **Paediatrics:** `1%–13%`), indicating that delays concentrate primarily at specialty referral and inpatient admission stages rather than initial triage.
+Skills & Capabilities Demonstrated
 
-## Tools Used
-* **Power BI Desktop** (Data Modeling, DAX, Data Visualization)
-* **Power Query (M)** (Data Cleaning & Type Formatting)
+Usage & Notes
 
+Dashboard Structure
 
+4-Hour Breach Rate by Specialty and Year (2020–2025) — Compares 4-hour breach percentages across clinical specialties (including AMHAT, Emergency/Urgent care, Gynaecology, Medicine, Obstetrics, Paediatrics, and other specialties) from 2020 to 2025.
 
-<img width="1990" height="1133" alt="image" src="https://github.com/user-attachments/assets/4ef193f7-0819-4573-81cb-94910e1d48e4" />
+4-Hour Breach Rate by Arrival Mode — Contrasts 4-hour breach rates between Ambulance and Walk-In arrivals.
 
+A&E Attendances Over Time — Tracks attendance volume across years, quarters, and months.
 
-**Ambulance arrivals experience substantially higher 4-hour breach rates than walk-ins, patients arriving with ambulance are more likely to need an inpatient bed, exposing them to downstream flow bottlenecks (ward bed availability, specialty review delays, and discharge/admission decision queues).
+Overall 4-Hour Breach Rate Trend — Shows the annual progression of the overall 4-hour breach rate from 2020 through 2025.
 
-<img width="1979" height="1174" alt="image" src="https://github.com/user-attachments/assets/847e1862-2434-44fd-88c6-4db886d99a10" />
+Key Operational Insights
 
-**a clean star schema, modular DAX measures, tidy small multiples, and clear report documentation
+Sustained rise in 4-hour breaches: Overall 4-hour breach rates increased from 9% in 2020 to 32% in 2025, driven by a sharp climb between 2020 and 2022 (9% to 25%) and a further rise from 26% in 2024 to 32% in 2025.
+
+Higher breach pressure for ambulance arrivals: Arrivals via Ambulance experience substantially higher breach rates than Walk-In attendances, pointing to higher patient acuity, assessment or handover delays, and downstream inpatient flow pressures.
+
+Step-up in attendance baseline: Monthly A&E attendances rose from roughly 1K–1.5K in early–mid 2020 to a sustained baseline around 2K+ per month from 2021 onward, coinciding with higher breach pressure.
+
+Wide variation across specialties: Breach rates vary significantly by specialty and year, indicating specific clinical pathways and capacity pinch points where targeted operational intervention has the greatest impact.
+
+Skills & Capabilities Demonstrated
+
+BI & Visualisation: Microsoft Power BI, DAX calculations, interactive cross-filtering, visual hierarchy, and executive storytelling.
+
+Operational & Healthcare Analytics: 4-hour urgent/emergency target monitoring, demand vs. breach trend analysis, and arrival-mode / specialty segmentation.
+
+Usage & Notes
+
+Open the .pbix report in Power BI Desktop to explore interactive cross-filtering across years, arrival modes, and specialties.
+
+Any dataset used for demonstration or portfolio sharing is anonymised or representative sample data.

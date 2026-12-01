@@ -1,18 +1,18 @@
-##A&E Performance & 4-Hour Breach Analysis (2020–2025)
+#A&E Performance & 4-Hour Breach Analysis (2020–2025)
 
-*An interactive Microsoft Power BI dashboard analysing Accident & Emergency (A&E) attendances and 4-hour breach performance between 2020 and 2025, segmented by arrival mode, clinical specialty, and time.
+An interactive Microsoft Power BI dashboard analysing Accident & Emergency (A&E) attendances and 4-hour breach performance between 2020 and 2025, segmented by arrival mode, clinical specialty, and time.
 
-Table of Contents
+##Table of Contents
 
-Dashboard Structure
+*Dashboard Structure
 
-Key Operational Insights
+*Key Operational Insights
 
-Skills & Capabilities Demonstrated
+*Skills & Capabilities Demonstrated
 
-Usage & Notes
+*Usage & Notes
 
-Dashboard Structure
+##Dashboard Structure
 
 4-Hour Breach Rate by Specialty and Year (2020–2025) — Compares 4-hour breach percentages across clinical specialties (including AMHAT, Emergency/Urgent care, Gynaecology, Medicine, Obstetrics, Paediatrics, and other specialties) from 2020 to 2025.
 
@@ -22,7 +22,7 @@ A&E Attendances Over Time — Tracks attendance volume across years, quarters, a
 
 Overall 4-Hour Breach Rate Trend — Shows the annual progression of the overall 4-hour breach rate from 2020 through 2025.
 
-Key Operational Insights
+##Key Operational Insights
 
 Sustained rise in 4-hour breaches: Overall 4-hour breach rates increased from 9% in 2020 to 32% in 2025, driven by a sharp climb between 2020 and 2022 (9% to 25%) and a further rise from 26% in 2024 to 32% in 2025.
 
@@ -38,7 +38,7 @@ BI & Visualisation: Microsoft Power BI, DAX calculations, interactive cross-filt
 
 Operational & Healthcare Analytics: 4-hour urgent/emergency target monitoring, demand vs. breach trend analysis, and arrival-mode / specialty segmentation.
 
-Usage & Notes
+##Usage & Notes
 
 Open the .pbix report in Power BI Desktop to explore interactive cross-filtering across years, arrival modes, and specialties.
 
